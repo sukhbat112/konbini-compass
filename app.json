@@ -20,6 +20,14 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Konbini Compass uses your location to point you to the nearest convenience store."
+        }
+      ]
+    ]
   }
 }
