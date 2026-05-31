@@ -25,6 +25,11 @@ metro.log
 # local dev helpers (not part of the app)
 connect-qr.png
 
+# local agent / editor tooling
+.claude/
+CLAUDE.md
+AGENTS.md
+
 # debug
 npm-debug.*
 yarn-debug.*
